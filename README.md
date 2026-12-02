@@ -25,6 +25,7 @@ ghcr.io/seeed-projects/recomputer-ai-lab-project/abandoned_luggage:latest
 | Project | Hardware | Description |
 | --- | --- | --- |
 | [Pull-up Counter](rk_project/pullup_counter/README.md) | reComputer RK3576 | YOLO11 Pose pull-up counting with RKNN NPU inference and a browser dashboard |
+| [Pills Counter](rk_project/pills_counter/README.md) | reComputer RK3576 | YOLO26n pill counting on the RKNPU with a user-drawn counting line, INT8/FP16 models, uploaded clips and a browser UI |
 
 ## Container definitions
 

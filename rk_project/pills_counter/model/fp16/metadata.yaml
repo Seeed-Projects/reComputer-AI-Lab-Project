@@ -1,0 +1,13 @@
+{
+  "task": "detect",
+  "batch": 1,
+  "imgsz": [
+    640,
+    640
+  ],
+  "names": [
+    "pill"
+  ],
+  "target_platform": "rk3576",
+  "precision": "fp16"
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "name": "Pills Counter",
+  "description": "Count pills crossing a drawn line on a medical production line (YOLO26n INT8/FP16, shadcn/ui)",
+  "chip": "rk3576",
+  "os": "Ubuntu 26.04 ARM64",
+  "model": "pills-rk3576-ca6b7b6",
+  "model_source": "rknn",
+  "precision": "int8",
+  "toolkit": null,
+  "runtime": "2.3.2",
+  "engine_revision": "ef39867f9c4661c6ad52dd8fc62d99716dd874bc",
+  "class_id": 0,
+  "class_name": "pill",
+  "expect_sample_detection": true,
+  "model_sha256": "ca6b7b6f28d09077fb6996ac673670fa11ec74769382ac028e604a3e49ff2cff",
+  "runtime_sha256": "d31fc19c85b85f6091b2bd0f6af9d962d5264a4e410bfb536402ec92bac738e8",
+  "models": [
+    {
+      "id": "int8",
+      "precision": "int8",
+      "file": "int8/pills-rk3576-ca6b7b6.rknn",
+      "name": "pills-rk3576-ca6b7b6",
+      "sha256": "ca6b7b6f28d09077fb6996ac673670fa11ec74769382ac028e604a3e49ff2cff"
+    },
+    {
+      "id": "fp16",
+      "precision": "fp16",
+      "file": "fp16/pills-rk3576-06fc417.rknn",
+      "name": "pills-rk3576-06fc417",
+      "sha256": "06fc41713d6b9858118922da257d01e32b8fd956c65c237a5d9c1195c4bdc21e"
+    }
+  ],
+  "demo_video": {
+    "source": "",
+    "credit": "User-supplied test clip (internal)",
+    "sha256": "15b691abd59b487eb542bb80306cfb5878e9db1545bfd5e083b40a931d34c44c",
+    "has_poster": true
+  }
+}
